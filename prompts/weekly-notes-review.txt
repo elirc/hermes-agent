@@ -1,0 +1,10 @@
+﻿Review my notes from the past week in C:\Users\Owner\obsidian-vault\engineering\ (daily/, debugging/, reviews/, reflections/).
+
+Output:
+1. Recurring themes - patterns across days I might not see up close.
+2. Unresolved follow-ups - anything promised and not closed. Flag ones now older than two weeks.
+3. ADR candidates - decisions sitting in daily logs that deserve a real decision record.
+4. Review-delta trend - from reviews/: am I catching more of what the agent catches? Cite entries.
+5. Next week's practice skill - ONE skill, chosen from the actual gaps above, with a concrete exercise for the FABLEDOCS Section 2 practice slot.
+
+Keep it under 400 words. Rank by importance, don't inventory.

@@ -1,0 +1,7 @@
+﻿Given this change, design the smallest meaningful test coverage.
+
+Output:
+1. Behaviors that MUST be locked down, each mapped to a level (unit / integration / e2e) with one line on why that level and not a cheaper one.
+2. The single most valuable test if I only write one - and what it protects against.
+3. Tests NOT to write: cases that would lock down implementation trivia, duplicate existing coverage, or test the framework. Name at least 2.
+4. Any behavior that's important but genuinely hard to test - flag it for manual verification notes instead of pretending a bad test covers it.

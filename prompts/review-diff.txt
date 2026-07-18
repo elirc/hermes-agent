@@ -1,0 +1,9 @@
+﻿Review my current git diff. Two passes, strictly separated - do not mix them.
+
+PASS 1 - Correctness only: bugs, regressions, edge cases, broken invariants, missing error handling, concurrency/state issues. For each finding: severity (blocker/major/minor), file:line, the failure scenario as concrete inputs -> wrong behavior. No style, naming, or structure comments in this pass. If you find nothing, say "no correctness findings" rather than padding.
+
+PASS 2 - Maintainability only: boundaries, naming, readability, test quality, future-change cost. Max 5 findings, ranked by how much they'll cost the next person.
+
+Then: the three questions a good reviewer would ask the author of this diff - things the diff alone can't answer.
+
+Do not suggest rewrites unless a finding warrants it; findings first.

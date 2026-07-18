@@ -1,0 +1,5 @@
+﻿Quiz me on the architecture we just mapped. Rules:
+- One question at a time. Wait for my answer.
+- Six questions total, escalating: 2 on structure, 2 on data flow and failure modes, 2 on "what would you change and what breaks."
+- After each answer, grade it (solid / partial / gap) and, on partial or gap, give the better mental model in 3 sentences or less. Do not move on until you've corrected the model.
+- After question six, output: my weakest area, the misconception behind it, and one concrete 20-minute exercise in this repo to fix it.

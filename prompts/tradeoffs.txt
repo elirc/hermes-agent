@@ -1,0 +1,8 @@
+﻿For <feature or decision>, give me three genuinely different implementation options (not one real option and two strawmen).
+
+Output:
+1. A comparison table: complexity, testability, migration risk, performance, future maintenance cost. One honest sentence per cell, no hedging.
+2. Your recommendation and why, in 3 sentences.
+3. The flip condition: what fact about this project, if true, would make you recommend a different option instead. Be specific enough that I could go check it.
+
+If any option depends on an assumption about the codebase you haven't verified, mark it ASSUMED.

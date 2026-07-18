@@ -1,0 +1,9 @@
+﻿Write a PR description for my current branch.
+
+Sections: User/system impact (what changes for whom), Technical approach (the one or two decisions that matter, not a file-by-file tour), Risks (honest, specific), Verification (exactly what I ran or clicked, so a reviewer can repeat it).
+
+Rules:
+- Under 250 words total.
+- No inflation: no "significantly improves", "robust", "comprehensive". State what it does.
+- If verification is thin, say what's untested rather than implying coverage.
+- Write it so a reviewer who reads only this description asks better questions, not fewer.

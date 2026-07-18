@@ -1,0 +1,13 @@
+﻿Turn this request into an engineering work item: <paste request or describe>.
+
+Output in this exact structure:
+# Work Item: <name>
+## Goal - one sentence, outcome not activity.
+## Non-Goals - minimum 3. Things a reasonable person might assume are included but are not.
+## Assumptions - what I'm taking as true; flag any I should verify before starting.
+## Dependencies - people, systems, decisions I'm waiting on.
+## Risks - max 5, ranked, each with a mitigation or an accepted-risk note.
+## Milestones - checkpoints where the work is demonstrably partially done.
+## Verification - how we'll know it works, written BEFORE implementation. Specific commands, tests, or observable behavior.
+
+If the request is too vague to fill a section honestly, put the clarifying question I should ask in that section instead of guessing.

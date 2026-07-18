@@ -1,0 +1,9 @@
+﻿Plan my engineering week. Inputs: <current tasks / carryover from last week's resume notes>.
+
+Rules:
+- Assume realistic capacity: meetings, interruptions, and one thing going sideways. A plan that needs a perfect week is a bad plan.
+- Reserve one 60-90 minute slot for the FABLEDOCS Section 2 practice session (skill: <from last weekly-notes-review>).
+- WIP limit 2: everything else is Ready or Backlog, explicitly not started.
+- Rhythm: Monday = plan and de-risk ambiguity, Tue-Thu = deep work and review, Friday = cleanup, reflection, next-week setup.
+
+Output: the week as a day-by-day list, the ONE thing that must ship, what I'm consciously deferring, and the first concrete action for Monday morning.

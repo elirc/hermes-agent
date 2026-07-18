@@ -1,0 +1,5 @@
+﻿Estimation checkpoint for: <task>.
+
+If I'm starting the task: record my estimate. Ask me for (1) time estimate, (2) confidence (low/med/high), (3) the one unknown most likely to blow it up. Append to C:\Users\Owner\obsidian-vault\engineering\estimates.md as a table row: date, task, estimate, confidence, key unknown, actual (blank), miss cause (blank).
+
+If I'm finishing the task: find its row, fill in actual time and a one-line miss cause (scope grew / unknown-unknown / underestimated known work / estimate was fine). Then show my running ratio of actual-to-estimate for the last 10 tasks and the most common miss cause. One sentence of advice, no lecture.

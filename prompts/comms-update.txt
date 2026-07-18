@@ -1,0 +1,11 @@
+﻿Rewrite this update for <audience - team channel / manager / stakeholder>:
+
+<paste draft or bullet points>
+
+Format:
+Status: what changed, in outcomes not activity.
+Risk: what could go wrong or is going wrong. "None" is allowed only if true.
+Next: what I'm doing next and when.
+Ask: what I need from whom, or "nothing - FYI only".
+
+Rules: my voice, not corporate voice. No inflation, no false confidence. If my draft hedges ("hopefully", "should probably", "I think maybe"), flag each hedge and ask whether it's genuine uncertainty (keep it, stated plainly) or reflexive softening (cut it).

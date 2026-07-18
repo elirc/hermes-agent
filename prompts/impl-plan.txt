@@ -1,0 +1,10 @@
+﻿I need to implement: <feature or task>.
+
+Inspect the relevant code first, then give me the smallest safe implementation plan:
+- Files to touch, with paths, and one line each on the change.
+- What I am deliberately NOT doing in this change (minimum 2 items).
+- Risks, ranked, max 5 - only risks specific to this change, not generic ones.
+- Test plan: which behaviors get locked down and at what level (unit/integration/e2e).
+- Rough size: hours, and whether it should be split into multiple PRs.
+
+End with: "Most contestable decision in this plan:" and name the one choice a reviewer is most likely to challenge, with the strongest argument against it. I will respond with my position before we start.

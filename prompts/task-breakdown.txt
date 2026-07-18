@@ -1,0 +1,13 @@
+﻿Break <project or work item> into PR-sized slices.
+
+For each slice:
+- Name and one-line scope.
+- Expected files.
+- The test(s) that lock its behavior.
+- Review risk: what a reviewer will worry about.
+- Estimated size (S/M/L, where L means "split this further").
+
+Rules:
+- Each slice must be independently verifiable - if I can only tell it works after a later slice lands, merge them or reorder.
+- Give the merge order and note which slices could proceed in parallel.
+- If the honest breakdown is one big slice, say so and explain why rather than inventing artificial seams.

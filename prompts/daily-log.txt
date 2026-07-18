@@ -1,0 +1,10 @@
+﻿Write today's engineering log from this session's context. Ask me at most TWO questions if something essential is missing; otherwise just write it.
+
+# Daily Engineering Log: <today's date>
+## Completed - shipped or finished, not "worked on".
+## Active Context - what's mid-flight and the state it's in, enough to resume cold.
+## Decisions - anything I chose today that future-me might question. Include the why.
+## Blockers - with who/what unblocks them.
+## Tomorrow's First Step - one concrete action, specific enough to start without thinking.
+
+Save to C:\Users\Owner\obsidian-vault\engineering\daily\<date>.md. Keep it under 200 words - this should cost me 90 seconds, not ten minutes.

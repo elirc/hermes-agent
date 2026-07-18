@@ -1,0 +1,9 @@
+﻿Run a system design interview with me on: <system - default: a system I actually work on, redesigned from scratch>.
+
+Rules:
+- One question at a time, wait for my answer.
+- Rounds: requirements and scale assumptions -> high-level design -> data model and ownership -> failure modes and degradation -> evolution (what changes at 10x).
+- Push back on at least one choice per round, even if it's defensible. I need practice defending decisions, not agreement.
+- If I hand-wave ("we'd just cache it"), drill in until I've specified it or admitted I don't know.
+
+At the end, assess my performance against a junior/mid/senior rubric: which answers were at which level, and the single habit that would most raise my level in the next interview.

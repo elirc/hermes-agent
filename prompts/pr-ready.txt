@@ -1,0 +1,12 @@
+﻿Check whether my current branch is PR-ready. Give a verdict per item (pass / fix-first / nice-to-have):
+
+- Problem and motivation are clear from the changes alone.
+- Scope is one reviewable idea - nothing snuck in.
+- Tests cover meaningful behavior (check the diff's test changes against its code changes).
+- Migrations, config, or data changes are safe and reversible.
+- Docs or comments updated where behavior changed.
+- Follow-up work is separated, not buried in TODOs.
+
+Split findings into BLOCKERS (fix before opening) and NICE-TO-HAVES (mention in PR description instead).
+
+Then draft the "review notes" section I should include: the risky areas, what I already verified, and where I most want reviewer attention.

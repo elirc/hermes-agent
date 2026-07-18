@@ -1,0 +1,11 @@
+﻿Map this repository area: <path or "whole repo">.
+
+Cover, in order:
+1. Entry points and request/data lifecycle - how does work enter, flow, and leave? Cite actual file paths at every step.
+2. The 3-5 abstractions that carry the most weight, one sentence each on what would break if it changed.
+3. Data ownership - which module owns which state, and where ownership is murky.
+4. Failure modes - what breaks first under load, bad input, or partial failure.
+5. Where a new engineer should start reading, and why there.
+6. Three things NOT to change casually, with the reason.
+
+Keep the whole map under 600 words. If you are inferring rather than reading, say so explicitly per item.

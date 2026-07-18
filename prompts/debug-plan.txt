@@ -1,0 +1,11 @@
+﻿I'm debugging: <symptom>. My hypotheses so far, with how I'd check each:
+
+<paste your written hypotheses - if you haven't written any, stop and write them first; that's the protocol>
+
+Your job, in order:
+1. Critique my hypotheses: which are actually the same hypothesis, which don't explain the full symptom, which have a cheaper check than the one I proposed.
+2. Add hypotheses I'm missing - especially the boring ones (config, environment, caching, stale state, wrong assumption about expected behavior).
+3. Order all checks by information gain per minute: which check kills the most hypotheses fastest?
+4. For each check, state what result would FALSIFY the hypothesis, not just support it.
+
+Do NOT propose fixes or write code until I've reported check results and we've confirmed a root cause.

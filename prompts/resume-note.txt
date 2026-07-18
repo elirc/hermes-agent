@@ -1,0 +1,11 @@
+﻿Write a resume note for my current task so I can stop now and restart cold.
+
+# Resume Note: <task>
+## Current State - what works, what doesn't, one paragraph.
+## Files Touched - paths, one line each on what changed.
+## Decisions - made this session, with the why.
+## Checks - what's passing, what's failing, with the actual failure text for anything red.
+## Next Command - the literal command to run first when I resume. Copy-pasteable, correct directory noted.
+## Next Step - the first implementation move after that command, specific enough to start in under a minute.
+
+If the honest answer to Next Step is "figure out X", write the figuring-out step itself (what to read, what to try).

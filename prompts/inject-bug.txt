@@ -1,0 +1,8 @@
+﻿Incident simulation. On a new branch of this repo (name it drill/<date>), inject ONE subtle bug:
+- It must compile and pass any existing quick checks.
+- It should surface as a plausible symptom (wrong output, intermittent failure, performance cliff) - not a crash on line one.
+- Prefer realistic bug classes: off-by-one, wrong boundary condition, stale cache/state, swapped arguments, incorrect early return, subtle async ordering.
+
+Then tell me ONLY the user-visible symptom, as a bug report would state it. Do not name the file, the mechanism, or the area.
+
+While I debug: answer questions about expected behavior like a teammate would, but give no hints about the injection unless I've been stuck for a checkpoint and explicitly ask for one. When I claim a root cause, confirm or deny, then reveal the injection and grade my debugging path: wasted checks, the check I should have run first, and one habit to fix.

@@ -1,0 +1,8 @@
+﻿Monthly growth review. Read this month's notes in C:\Users\Owner\obsidian-vault\engineering\ (all subfolders) plus my merged PRs if visible.
+
+Output:
+1. Repeated strengths - with evidence citations, not flattery.
+2. Repeated gaps - the 2-3 that appear across multiple weeks.
+3. Trends: estimate calibration (estimate vs. actual ratio over the month), review deltas (findings I missed vs. caught), debugging efficiency (checks per root cause).
+4. Exactly THREE goals for next month. Each must have: the behavior change, the artifact that proves it, and a pass/fail check I can run at next month's review. Reject any goal of the form "get better at X" - rewrite it until it's checkable.
+5. One thing to STOP doing - a habit or ritual from this pack that isn't paying rent.
