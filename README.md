@@ -12,7 +12,7 @@ This machine is already configured with:
 - Codex authentication through the ChatGPT subscription path.
 - A `hermes-tools` callback in the Codex configuration.
 
-The relevant configuration files are:
+The relevant configuration files (`hermes config path` prints the first) are:
 
 ```text
 C:\Users\Owner\AppData\Local\hermes\config.yaml
@@ -89,8 +89,9 @@ hermes -z (Get-Content .\prompts\review-diff.txt -Raw)
 Add a small helper to your PowerShell profile if you use them often:
 
 ```powershell
+$HermesPack = "C:\path\to\hermes-agent"   # your clone of this repo
 function hp($name) {
-  $prompt = Join-Path "C:\Users\Owner\Desktop\hermes\prompts" "$name.txt"
+  $prompt = Join-Path $HermesPack "prompts\$name.txt"
   hermes -z (Get-Content $prompt -Raw)
 }
 ```
@@ -126,8 +127,9 @@ substitute for engineering judgment.
 - [`README-PRODUCTIVITY-DAILY-LIFE.md`](README-PRODUCTIVITY-DAILY-LIFE.md) —
   routines for work productivity, personal administration, and staying on top
   of commitments.
-- [`FABLEDOCS.md`](FABLEDOCS.md) — complete operating system, weekly loop,
-  automation, and note structure.
+- [`FABLEDOCS.md`](FABLEDOCS.md) — proposed consolidated rewrite of the
+  READMEs (weekly loop, automation, note structure). The original READMEs were
+  kept; read its status note first.
 - [`FABLEPROMPTS.md`](FABLEPROMPTS.md) — source and rationale for the executable
   prompt library.
 - [`README-HERMES-CODEX-QUICKSTART.md`](README-HERMES-CODEX-QUICKSTART.md) —
@@ -140,6 +142,7 @@ substitute for engineering judgment.
   formats and review rituals.
 - [`README-ORGANIZING-ENGINEERING-WORK.md`](README-ORGANIZING-ENGINEERING-WORK.md)
   — task breakdown, planning, and handoff practices.
+- [`TODO.md`](TODO.md) — personal checklist for working through this pack.
 
 ## Hermes or Codex?
 

@@ -364,13 +364,13 @@ Output: the week as a day-by-day list, the ONE thing that must ship, what I'm co
 Writes each prompt above to `prompts/<name>.txt` so the `hp` wrapper and `review-me.ps1` from FABLEDOCS Section 7 work. Run from this folder:
 
 ```powershell
-$src = Get-Content "C:\Users\Owner\Desktop\hermes\FABLEPROMPTS.md" -Raw
-New-Item -ItemType Directory -Force "C:\Users\Owner\Desktop\hermes\prompts" | Out-Null
+$src = Get-Content ".\FABLEPROMPTS.md" -Raw
+New-Item -ItemType Directory -Force ".\prompts" | Out-Null
 $pattern = '(?ms)^### (?<name>[a-z-]+).*?```text\r?\n(?<body>.*?)\r?\n```'
 foreach ($m in [regex]::Matches($src, $pattern)) {
   $name = $m.Groups['name'].Value
   $body = $m.Groups['body'].Value
-  Set-Content -Path "C:\Users\Owner\Desktop\hermes\prompts\$name.txt" -Value $body -Encoding utf8
+  Set-Content -Path ".\prompts\$name.txt" -Value $body -Encoding utf8
   Write-Host "wrote prompts\$name.txt"
 }
 ```

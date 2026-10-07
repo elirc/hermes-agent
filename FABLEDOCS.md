@@ -1,5 +1,7 @@
 # Fable Docs: Improved Hermes README Pack
 
+> **Status (2026-10-06):** this is a proposal. The README files it says it "replaces" are still the live docs. What exists in the repo today: `prompts/` (20 files, generated from `FABLEPROMPTS.md` and in sync with it). What does **not** exist in the repo: `PLAN.md`, `review-me.ps1`, the profile functions, and the scheduled tasks; the snippets below are what you would create. Paths under `C:\Users\Owner\obsidian-vault\` are this machine's note vault.
+
 Revised versions of each README in this folder. Same topics, rebuilt around three fixes the originals lacked:
 
 1. **Anchored to real work.** The weekly loop runs on actual projects (GitJira sprint PRs, aihelper, this machine's repos), not hypothetical "pick a feature area."
@@ -60,7 +62,7 @@ One GitJira sprint PR per week is the default vehicle — it exists, it has an a
 
 #### Enforced mechanics
 
-- **Review gating:** run Hermes review only through `review-me.ps1`, which refuses until `MY-REVIEW.md` for the current diff exists and is non-trivial. Your review taste grows from the *diff between your findings and the agent's*, nowhere else.
+- **Review gating:** run Hermes review only through `review-me.ps1`, which refuses until your own review file for the current branch (`reviews\<branch>-my-review.md` in the vault, see Section 7) exists and is non-trivial. Your review taste grows from the *diff between your findings and the agent's*, nowhere else.
 - **Debugging protocol:** before asking Hermes anything about a bug, write hypotheses + a falsifying check for each into the debugging journal. Then ask Hermes to critique the plan — not to solve the bug. Grade your hypotheses afterward.
 - **Estimation:** every task gets a written estimate Monday. Friday's reflection records actual vs. estimate. Track the ratio; a mid→senior signal is that ratio stabilizing near 1 while task ambiguity increases.
 
@@ -180,7 +182,7 @@ hermes -z "Reply with exactly: HERMES_CODEX_OK"
 **Two additions the original missed:**
 
 1. **Persona in config, not in prompts.** Half the pack's prompts began "Act as a senior SWE coach." Set that once in Hermes's system-prompt / instructions mechanism (check `hermes config show` for the field; otherwise a per-project instructions file) so every session starts in coach mode. Prompts then carry only the task, not the persona.
-2. **Wrappers before first use.** Install the PowerShell profile functions (Section 7) before running the loop. The setup isn't done when `hermes` responds; it's done when `hlog`, `hreview`, and `hresume` work.
+2. **Wrappers before first use.** Install the PowerShell profile functions (Section 7) before running the loop. The setup isn't done when `hermes` responds; it's done when `hlog`, `hresume`, and `review-me.ps1` work.
 
 **Hermes vs. Codex directly vs. Claude Code — the actual division of labor:**
 
@@ -196,7 +198,7 @@ Using two agents on the same diff isn't redundancy — disagreement between revi
 
 ### prompts/ directory
 
-Create `prompts/` here with one file per prompt. Contents distilled from the originals (persona removed — it lives in config now):
+`prompts/` holds one file per prompt (20 files), generated from `FABLEPROMPTS.md` by its extraction script. Contents distilled from the originals (persona removed — it lives in config now):
 
 | File | Purpose |
 | --- | --- |
@@ -218,12 +220,15 @@ Create `prompts/` here with one file per prompt. Contents distilled from the ori
 | `monthly-review.txt` | Strengths, gaps, calibration trends, three specific goals |
 | `design-interview.txt` | Interviewer mode; one question at a time; push back |
 | `comms-update.txt` | Status / Risk / Next / Ask, concise, no inflation |
+| `inject-bug.txt` | Incident simulation: plant one subtle bug on a branch, give only the symptom |
+| `estimate.txt` | Record an estimate before a task; compare with actual after |
 
 ### PowerShell profile functions
 
 ```powershell
+$HermesPack = "C:\path\to\hermes-agent"   # your clone of this repo
 function hp($name) {
-  hermes -z (Get-Content "C:\Users\Owner\Desktop\hermes\prompts\$name.txt" -Raw)
+  hermes -z (Get-Content (Join-Path $HermesPack "prompts\$name.txt") -Raw)
 }
 function hlog    { hp daily-log }
 function hresume { hp resume-note }
@@ -252,4 +257,4 @@ Write-Host "`nNow log the delta: what did it catch that you missed, and vice ver
 | Fri 16:00 | `hp weekly-notes-review` over the vault | appended to weekly reflection |
 | 1st of month 9:00 | `hp monthly-review` over the vault | `reflections/YYYY-MM-review.md` |
 
-Register with `schtasks` or Task Scheduler GUI; each runs a one-shot `hermes -z` so nothing depends on you remembering the ritual.
+Register with `schtasks` or Task Scheduler GUI; each runs a one-shot `hermes -z` so nothing depends on you remembering the ritual. Hermes also has its own scheduler (`hermes cron list|create|pause|remove`, see `hermes cron --help`); pick one mechanism, not both.

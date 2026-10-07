@@ -46,8 +46,9 @@ The reusable prompts in this repository live in [`prompts/`](prompts/). Add this
 helper to your PowerShell profile:
 
 ```powershell
+$HermesPack = "C:\path\to\hermes-agent"   # your clone of this repo
 function hp($name) {
-  $prompt = Join-Path "C:\Users\Owner\Desktop\hermes\prompts" "$name.txt"
+  $prompt = Join-Path $HermesPack "prompts\$name.txt"
   hermes -z (Get-Content $prompt -Raw)
 }
 ```

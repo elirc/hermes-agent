@@ -68,8 +68,9 @@ notes unless you have deliberately chosen a secure storage method.
 The repository includes reusable work prompts:
 
 ```powershell
+$HermesPack = "C:\path\to\hermes-agent"   # your clone of this repo
 function hp($name) {
-  $prompt = Join-Path "C:\Users\Owner\Desktop\hermes\prompts" "$name.txt"
+  $prompt = Join-Path $HermesPack "prompts\$name.txt"
   hermes -z (Get-Content $prompt -Raw)
 }
 ```

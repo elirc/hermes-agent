@@ -92,9 +92,11 @@ and [FABLEDOCS.md](FABLEDOCS.md).
 
 ## 5. Housekeeping (this repo)
 
-- [ ] Review the uncommitted `cleanup-*.ps1` / `finish-*.ps1` scripts — run or
-      delete them, then commit or discard so `git status` is clean.
-- [ ] Commit the two new README files and the modified README.md.
+- [x] Commit the `cleanup-*.ps1` / `finish-*.ps1` scripts, the two new README
+      files, and the modified README.md (done in commit `8091809`, 2026-09-30).
+- [ ] The cleanup scripts hard-code this machine's paths (`C:\Users\Owner\...`)
+      and act on real directories. Read each one and run it only with its
+      dry-run default (`-Execute` absent) before deciding whether it still belongs here.
 
 ---
 
